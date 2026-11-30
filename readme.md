@@ -79,6 +79,10 @@ You can post ideas or contribute to the project over at the GitHub repository, w
 
 ## Changelog
 
+### v1.1.4 - 30th November 2026
+
+- Update WordPress tested-up-to metadata to 7.2.
+
 ### v1.1.3 - 16th November 2026
 
 - Update WordPress tested-up-to metadata to 7.1.
